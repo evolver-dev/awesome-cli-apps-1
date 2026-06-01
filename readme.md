@@ -248,6 +248,7 @@ Expose a service running on localhost to the public web for testing and sharing.
 - [s3m](https://github.com/s3m/s3m) - Stream of data into S3 buckets.
 - [bencher](https://github.com/bencherdev/bencher) - A continuous benchmarking tool.
 
+- [evolver-tools](https://github.com/evolver-dev/evolver-tools) - 260+ zero-dependency CLI tools covering system monitoring, network diagnostics, data processing, and more. `pip install evolver-tools`
 ### Docker
 
 - [lstags](https://github.com/ivanilves/lstags) - Synchronize images across registries.
